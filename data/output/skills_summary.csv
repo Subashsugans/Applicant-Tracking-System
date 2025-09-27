@@ -1,0 +1,526 @@
+index,file_path,extension,text,candidate_name,email,phone,python_skill,sql_skill,other_skills,all_skills
+1,../data/input/example_resumes\Brendan_Herger_Resume.pdf,.pdf,"Brendan Herger
+
+Hergertarian.com | 13herger@gmail.com  |  + 1 (415) 582-7457
+
+1209 Page Street No. 7 San Francisco, Ca 94117
+
+Selected Experience
+
+Data Scientist
+
+Data Innovation Lab @ Capital One (San Francisco, Ca.)   06/15 - Now 
+Lead research team modeling for fraud problem space with class 
+imbalance & adversaries; H2O.ai, GraphLab, SKLearn
+Deployed sub-millisecond real time model; Apache Apex
+Recommended distributed machine learning frameworks for general 
+adoption at Capital One; H2O.ai, GraphLab, Apache Spark
+
+Various Technical Positions
+
+Lawfty (San Francisco, Ca.), RevUp Software (Redwood City, Ca.), 
+Perkins + Will Architecture (San Francisco, Ca.) & Lawrence Berkeley 
+National Lab. (Berkeley, Ca.)
+
+Front End Supervisor
+
+The Home Depot Pro (Colma, Ca.)                                        05/11 - 03/13
+Positions held: Cashier, Special Services Assoc., Tool Rental Assoc.
+Supervised and trained a staff of 10-30 team members
+
+Education
+MS, Analytics
+
+University of San Francisco, July 2015
+Relevant Coursework: Machine Learning, Adv. Machine Learning, Data 
+Acquisition, Exploratory Data Analysis, Relational Databases, NoSQL 
+Databases, Linear Regression Analysis, Time Series Analysis, Intro. SAS
+
+BS, Physics
+
+University of San Francisco, May 2014
+Minors: Computer Sciences, Mathematics
+Honors: University Scholar, President of ΠΜΕ Math Honors Society
+Relevant Coursework: Software Development, Data Structures & 
+Algorithms, Differential Eqn.’s, Linear Algebra, Graduate Econometrics
+
+Personal Projects
+
+Identified genre of Billboard 
+Hot 100 songs using ensemble 
+algorithm built with Support 
+Vector Machine, Neural Network, 
+Stochastic Gradient Boost, and 
+Random Forest  algorithms; 
+Python, Pandas, R and Scikit-Learn
+
+Implemented Naive Bayes text 
+classification algorithm and trained 
+this algorithm to correctly label 
+83% of movie reviews; Python, 
+numpy and Pandas
+
+Created database containing lyrics 
+of Billboard Hot 100 songs since 
+1958; R, Python, Pandas and 
+Beautiful Soup 4
+
+Built a multi-threaded web scraper 
+and search engine with web 
+user interface; Java, MySQL and 
+HTML5/CSS
+
+Built resume parsing package 
+which extracts text, finds contact 
+details, and checks for required 
+keywords; Python and Pandas
+
+Online
+
+Hergertarian.com
+github.com/bjherger
+linkedin.com/in/bjherger
+hergertarian.wordpress.com/
+
+",Brendan Herger,13herger@gmail.com,"1 (415) 582-7457
+
+1209 ",True,True,[],"SQL, Python"
+3,../data/input/example_resumes\subash S2.pdf,.pdf,"SUBASH S 
+
+  C O N T A C T  
+
+  P R O F I L E  
+
+Mobile : 9791587937 
+Mail Id : subash79sugan@gmail.com 
+Address: Thettalam, 
+               Chengalapttu , 
+               Tamil Nadu – 603406 
+
+    I am looking for a position to kickstart my career where can               
+utilize my interpersonal skills to achieve goals of a company 
+and to gain practical experience. 
+
+  E D U C A T I O N  
+
+  K E Y  S K I L L S  
+
+➢  PURSUING MSC IN 
+DATA SCIENCE & 
+BUSINESS ANALYST 
+(2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - 
+Pallavaram with 75%. 
+
+➢  BACHELOR OF 
+SCIENCE IN 
+MATHEMATICS 
+ (2019-2022) 
+ Meenakshi Ammal Arts & 
+Science College - 
+Uthiramerur with 80%.  
+
+➢  HSC - (2017-2019) 
+ Meenakshi Ammal 
+Matriculation Higher 
+Secondary School -  
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+
+Serva Sev  Vidyalaya   
+Matriculation School  
+Uthiramerur with 96.2% 
+
+➢  Python 
+➢  SQL 
+➢  Machine Learning 
+➢  Power Bi 
+➢  MS Office 
+
+C E R T I F I C A T I O N S  
+
+•  DATA SCIENCE INTERNSHIP in machine learning 
+
+•  PYTHON programming course 
+
+•  AI WITH DATA SCIENCE INTERNSHIP for one 
+
+month(feb-mar)2024 
+
+E X P E R I E N C E  
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab (Robotics and Artificial            
+
+Intelligence Company) – Nanganallur 
+
+Duration : Febrauary 2024 – March 2024 
+
+P R O J E C T  
+
+Title : “ROAD LANE DETECTION WITH OPENCV” 
+
+Duration : 3 Months 
+
+Description:  lane  detection  is  a  computer  vision  task  that 
+involves identifying the boundaries of driving  
+lanes in a video or image of a road scene. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+ 
+",SUBASH S,subash79sugan@gmail.com,"9791587937 
+",True,True,[],"SQL, Python"
+4,../data/input/example_resumes\Subash update.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE  
+    I  am  looking  for  a  position  to  kickstart  my  career 
+where  can  utilize  my  interpersonal  skills  to  achieve 
+goals of a company and to gain practical experience. 
+
+KEY SKILLS  
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS  
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE (INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab (Robotics and Artificial            
+
+Intelligence Company) – Nanganallur 
+
+Duration : February 2024 – March 2024 
+
+PROJECT  
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves  
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+               Chengalpattu , 
+               Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+ (2019-2022) 
+ Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+ Meenakshi Ammal 
+Matriculation Higher 
+Secondary School -  
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+
+Serva Sev  Vidyalaya   
+Matriculation School  
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"91 9791587937 
+",True,True,[],"SQL, Python"
+5,../data/input/example_resumes\Subash update2.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE 
+
+I am looking for a data analyst position to kickstart 
+my career where can utilize my interpersonal skills to 
+achieve  goals  of  a  company  and  to  gain  practical 
+experience. 
+
+KEY  SKILLS 
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  Data Analysis 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS 
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE(INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab 
+Description: Collaborate with  team, contribute and thrive in a 
+dynamic, data-driven environment. There  expertise in SQL, Python, 
+and data visualization tools to make a the result as much wanted. 
+
+PROJECT 
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves 
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+
+Chengalpattu , 
+Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+(2019-2022) 
+Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+Meenakshi Ammal 
+Matriculation Higher 
+Secondary School - 
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+Serva Sev Vidyalaya 
+Matriculation School 
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"91 9791587937 
+",True,True,[],"SQL, Python"
+6,../data/input/example_resumes\Subash update3.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE 
+
+I am looking for a data analyst position to kickstart 
+my career where can utilize my interpersonal skills to 
+achieve  goals  of  a  company  and  to  gain  practical 
+experience. 
+
+KEY  SKILLS 
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  Data Analysis 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS 
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE(INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab 
+Description: Collaborate with  team, contribute and thrive in a 
+dynamic, data-driven environment. There  expertise in SQL, Python, 
+and data visualization tools to make a the result as much wanted. 
+
+PROJECT 
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves 
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+
+Chengalpattu , 
+Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+(2019-2022) 
+Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+Meenakshi Ammal 
+Matriculation Higher 
+Secondary School - 
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+Serva Sev Vidyalaya 
+Matriculation School 
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"91 9791587937 
+",True,True,[],"SQL, Python"

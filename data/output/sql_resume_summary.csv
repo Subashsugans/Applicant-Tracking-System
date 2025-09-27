@@ -1,0 +1,998 @@
+index,file_path,extension,text,candidate_name,email,phone,sql_skill
+0,../data/input/example_resumes\Bharath .pdf,.pdf,"BHARATH R K
+
+C O N T A C T  
+
+9360581178
+
+E D U C A T I O N
+
+Master Of Sciences (Data Science)
+
+Vels University
+
+2022-2024 (72 percentage)
+
+krishrkbharath@gmail.com
+
+Bachelor Of Science ( Computer Science)
+
+58/B ,EB Office Road ,
+Salaipudur, Kodumudi,
+Erode 638 151,
+Tamil Nadu,
+India
+
+O B J E C T I V E
+
+To  secure  a  challenging
+
+position  in  this  company
+
+in  order  to  improve  my
+
+skills  and  work  for  the
+
+growth of the company
+
+I N T E R E S T E D   T O P I C S
+
+Internet Of Things (IOT)
+
+E-Commerce
+
+H O B B I E S
+
+Reading Books
+
+Music
+
+Sports 
+
+Physical Fitness
+
+Kongu Arts And Science College
+
+2019-2022 (60 percentage)
+L A N G U A G E   K N O W N
+
+English
+
+Tamil
+
+T E C H N I C A L   S K I L L S
+
+ADVANCED EXCEL
+
+MY SQL
+
+BASICS OF POWER BI
+
+A C H I E V E M E N T S   A N D   A W A R D S
+
+INTERNSHIP ON DATASCIENCE
+
+         Getting hands-on certificate under
+
+Machine learning hosted by edureka
+
+learning centre
+
+HTML Tutorial
+
+         Successfully completed an online
+
+course Intermediate level of HTML(Great
+
+Learning)
+
+W O R K   E X P E R I E N C E
+
+2022-AT PRESENT: WHITESLIPS GLOBAL
+
+SERVICES PRIVATE LIMITED, BENGALURU
+
+AS MIS EXECUTIVE
+
+D E C L A R A T I O N
+
+I here by declare that the details and
+
+information given above are completely
+
+true to the best of my knowledge
+
+",BHARATH R K,krishrkbharath@gmail.com,"('', '936', '058', '1178')",True
+1,../data/input/example_resumes\Brendan_Herger_Resume.pdf,.pdf,"Brendan Herger
+
+Hergertarian.com | 13herger@gmail.com  |  + 1 (415) 582-7457
+
+1209 Page Street No. 7 San Francisco, Ca 94117
+
+Selected Experience
+
+Data Scientist
+
+Data Innovation Lab @ Capital One (San Francisco, Ca.)   06/15 - Now 
+Lead research team modeling for fraud problem space with class 
+imbalance & adversaries; H2O.ai, GraphLab, SKLearn
+Deployed sub-millisecond real time model; Apache Apex
+Recommended distributed machine learning frameworks for general 
+adoption at Capital One; H2O.ai, GraphLab, Apache Spark
+
+Various Technical Positions
+
+Lawfty (San Francisco, Ca.), RevUp Software (Redwood City, Ca.), 
+Perkins + Will Architecture (San Francisco, Ca.) & Lawrence Berkeley 
+National Lab. (Berkeley, Ca.)
+
+Front End Supervisor
+
+The Home Depot Pro (Colma, Ca.)                                        05/11 - 03/13
+Positions held: Cashier, Special Services Assoc., Tool Rental Assoc.
+Supervised and trained a staff of 10-30 team members
+
+Education
+MS, Analytics
+
+University of San Francisco, July 2015
+Relevant Coursework: Machine Learning, Adv. Machine Learning, Data 
+Acquisition, Exploratory Data Analysis, Relational Databases, NoSQL 
+Databases, Linear Regression Analysis, Time Series Analysis, Intro. SAS
+
+BS, Physics
+
+University of San Francisco, May 2014
+Minors: Computer Sciences, Mathematics
+Honors: University Scholar, President of ΠΜΕ Math Honors Society
+Relevant Coursework: Software Development, Data Structures & 
+Algorithms, Differential Eqn.’s, Linear Algebra, Graduate Econometrics
+
+Personal Projects
+
+Identified genre of Billboard 
+Hot 100 songs using ensemble 
+algorithm built with Support 
+Vector Machine, Neural Network, 
+Stochastic Gradient Boost, and 
+Random Forest  algorithms; 
+Python, Pandas, R and Scikit-Learn
+
+Implemented Naive Bayes text 
+classification algorithm and trained 
+this algorithm to correctly label 
+83% of movie reviews; Python, 
+numpy and Pandas
+
+Created database containing lyrics 
+of Billboard Hot 100 songs since 
+1958; R, Python, Pandas and 
+Beautiful Soup 4
+
+Built a multi-threaded web scraper 
+and search engine with web 
+user interface; Java, MySQL and 
+HTML5/CSS
+
+Built resume parsing package 
+which extracts text, finds contact 
+details, and checks for required 
+keywords; Python and Pandas
+
+Online
+
+Hergertarian.com
+github.com/bjherger
+linkedin.com/in/bjherger
+hergertarian.wordpress.com/
+
+",Brendan Herger,13herger@gmail.com,"('1', '415', '582', '7457')",True
+2,../data/input/example_resumes\Resume_Meherwer.pdf,.pdf,"MEHERWER ALI
+Senior Software Engineer
+E
+
++971 58 1210663
+
+q
+
+https://www.linkedin.com/in/meherwer-ali
+
+
+
+e
+
+meherwer.09@gmail.com
+
+Dubai-UAE(Residence Visa)
+
+EXPERIENCE
+
+SUMMARY
+
+Backend Software Engineer Dubai-UAE
+
+AiRRETAILER TECHNOLOGIES LLC -A PRODUCT BASED 
+ORGANIZATION
+C 2022 - Ongoing e
+CORPORATE BOOKING TOOL.
+
+Dubai-UAE
+
+
+
+
+
+
+
+
+
+Part of core decision making team regarding the backend architecture.
+Successfully integrated Sabre for AirShopping, Order Create and Order View 
+with the product.
+Successfully implemented Speciﬁcation for dynamic search ﬁltering
+Published API Guidelines for the backend team
+
+Senior Software Engineer I Karachi-Pakistan
+
+MEDZNMORE -A PRODUCT BASED ORGANIZATION
+C 2022 e
+WORKING ON PROVIDING EASY ACCESS TO HEALTHCARE SERVICES IN PAKiSTAN.
+
+Karachi, Pakistan
+
+
+
+
+
+
+
+Part of the core backend team for designing and improving the product.
+R&D for critical implementations of backend functionalities.
+Successfully implemented Debezium CDC for CQRS design complying with 
+Microservice architecture.
+
+Software Engineer II
+
+Global Northstar Club management ERP
+C
+
+Karachi Pakistan
+
+e
+
+A product based organization working on northstar club management system 
+which is deployed in multiple countries.
+
+
+
+
+
+
+
+
+
+Applied relevant technical skills to deliver program changes and data 
+separation to implement multi-tenancy and Microservices in Global 
+Northstar Club management ERP.
+Complies with and contributes to standards and procedures to ensure 
+development consistency.
+Successfully implemented RTopic and REDIS PUBSUB for Socket messaging 
+to provide consistency for multiple JVMs, which increased the notiﬁcation 
+speed by 40%.
+Refactored the entire Scheduler jobs mechanism to support multi-tenancy 
+and multiple JVMs, and provide consistency for jobs running in the entire 
+application, which Improved tomcat startup speed by 50%.
+
+Skilled and enthusiastic Software Engineer 
+with experience in building dynamic web 
+applications. Experience in designing and 
+implementing microservices-based 
+architecture, as well as knowledge of 
+microservices design patterns and best 
+practices. Adept at identifying bugs and 
+prescribing solutions. Currently seeking a job 
+where these abilities can be out to use while 
+serving the purposes of a team and further 
+honing Java programming skills.
+
+SKILLS
+
+Springboot
+
+Java
+
+Maven
+
+Hibernate
+
+Microseervices
+
+MVC
+
+Amazon Web Services
+
+Tomcat
+
+MySQL
+
+Postgres
+
+Oracle
+
+SQL Server
+
+MongoDB
+
+Firebase
+
+Cassandra
+
+Github
+
+Gitlab
+
+Bitbucket
+
+AngularJS
+
+ReactJS
+
+Html
+
+CSS
+
+JSP
+
+JavaScript
+
+JQuery
+
+JSON
+
+Linux
+
+UNIX
+
+Development Consultant (Part-time)
+
+UML
+
+Ruby
+
+Rails
+
+ERB
+
+RTopic
+
+LORRYZ
+C
+
+e
+
+Karachi, Pakistan
+
+A RAPIDLY GROWING DIGITAL FREIGHT NETWORK THAT PROVIDES ON-DEMAND 
+TRANSPORTATION SOLUTiONS iN DUBAI AND PAKiSTAN.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Design structure for enhancements and major alterations worked on 
+Microservices.
+Deﬁnes development tasks and provides time estimates to aid in scheduling.
+Assign and coordinate tasks of others. Acts as a focal point to communicate 
+department project activities.
+Deployment on AWS production with all the DevOps processing.
+Monitor performance optimization and identify issues before signiﬁcant live 
+application blockage.
+Recognized and improved code ineﬃciencies that led to an increase in app 
+stability by 50%.
+Stabilized application back‐end structure of the application that improved 
+development speed to 60%.
+Integrated AWS S3 for user data like images and videos.
+
+CICD
+
+Active Records
+
+Cooperation
+
+Adaptability
+
+Conﬂict Resolution
+
+TroubleShooting
+
+TeamWork
+
+Mentoring
+
+Date periodDate periodMicroserviceEDUCATION
+
+Bachelors in Computer Science
+
+FAST(National University of Computer and 
+Emerging Sciences)
+C
+
+ACHIEVEMENTS
+
+
+Debezium Implementation
+
+Successfully implemented Debezium as 
+CDC for logging SQL changes and sinking 
+data to NoSQL MongoDB for CQRS design.
+
+
+
+Sabre Integration
+
+Successfully integrated Sabre for 
+AirShopping, Order Create and Order 
+View with the AirRetailer Product.
+
+EXPERIENCE
+
+Junior Full-Stack Developer 
+
+CONURE ITS
+C
+
+e
+
+Karachi, Pakistan
+
+An iot based organization that provides iot solutions in USA
+
+
+
+Recognized and improved code ineﬃciencies that led to an increase in 
+application stability by 30%.
+
+Junior Software Engineer Karachi Ofﬁce-
+Headquarter
+
+USA REBOOT TECHNOLOGiES -A FiN-TECH ORGANiZATiON
+C
+
+e
+
+Karachi, Pakistan
+
+A PRODUCT FOR USA STOCK MARKET
+
+
+
+Worked on OMS and created signiﬁcant UX changes to incorporate user 
+suggestions.
+
+PROJECTS
+
+AIRRETAILER
+C
+
+e
+
+Dubai, UAE
+
+CORPORATE BOOKING TOOL
+
+
+
+
+
+
+
+
+
+A corporate booking tool that provides all in one booking functionality for 
+airlines, hotels, and transportation and is NDC 21.3 compatible and has a One 
+Order mechanism.
+Designed Air Retailer core product architecture with integration to 2 Supplier 
+Sabre and British Airways.
+Technologies: Springboot, Hibernate, Postgres, Cassandra, JUnit, Microservices, 
+SpringCloud, Eureka
+Website: https://airretailer.com
+
+MULTI TENANCY - Globalnorthstar
+C
+Karachi Pakistan
+
+e
+
+A project to improve the utilization of server resources, enhance user and support 
+experience, and align with modern technologies by redesigning the architecture 
+and structure of the Northstar product.
+
+
+
+
+
+
+
+
+
+Increased the notiﬁcation speed by 40% using REDIS PUBSUB.
+Improved tomcat startup speed by 50% by improving Scheduler 
+implementations.
+Technologies: Spring, Microservices, Struts, JSP, Hibernate, Redis, Docker, Ajax, 
+XPath, UNIX.
+Website: www.globalnorthstar.com
+
+LORRYZ
+C
+
+e
+
+UAE
+
+An online platform that connects cargo owners and truckers to improve delivery 
+eﬃciency, transparency, and control through booking, tracking, and feedback. The 
+platform is accessible through the web and a smartphone app.
+
+
+
+
+
+
+
+
+
+Improved code ineﬃciencies that led to an increase in app stability by 50%.
+Stabilized application backend structure of the application that improved 
+development speed to 60%.
+Technologies: Springboot, Hibernate, Debezium, Microservices, Kafka, JUnit, 
+MongoDB, MySQL, UML
+Website: http://medznmore.com
+
+Date periodDate periodDate periodDate periodDate periodDate period",MEHERWER ALI,meherwer.09@gmail.com,,True
+3,../data/input/example_resumes\subash S2.pdf,.pdf,"SUBASH S 
+
+  C O N T A C T  
+
+  P R O F I L E  
+
+Mobile : 9791587937 
+Mail Id : subash79sugan@gmail.com 
+Address: Thettalam, 
+               Chengalapttu , 
+               Tamil Nadu – 603406 
+
+    I am looking for a position to kickstart my career where can               
+utilize my interpersonal skills to achieve goals of a company 
+and to gain practical experience. 
+
+  E D U C A T I O N  
+
+  K E Y  S K I L L S  
+
+➢  PURSUING MSC IN 
+DATA SCIENCE & 
+BUSINESS ANALYST 
+(2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - 
+Pallavaram with 75%. 
+
+➢  BACHELOR OF 
+SCIENCE IN 
+MATHEMATICS 
+ (2019-2022) 
+ Meenakshi Ammal Arts & 
+Science College - 
+Uthiramerur with 80%.  
+
+➢  HSC - (2017-2019) 
+ Meenakshi Ammal 
+Matriculation Higher 
+Secondary School -  
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+
+Serva Sev  Vidyalaya   
+Matriculation School  
+Uthiramerur with 96.2% 
+
+➢  Python 
+➢  SQL 
+➢  Machine Learning 
+➢  Power Bi 
+➢  MS Office 
+
+C E R T I F I C A T I O N S  
+
+•  DATA SCIENCE INTERNSHIP in machine learning 
+
+•  PYTHON programming course 
+
+•  AI WITH DATA SCIENCE INTERNSHIP for one 
+
+month(feb-mar)2024 
+
+E X P E R I E N C E  
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab (Robotics and Artificial            
+
+Intelligence Company) – Nanganallur 
+
+Duration : Febrauary 2024 – March 2024 
+
+P R O J E C T  
+
+Title : “ROAD LANE DETECTION WITH OPENCV” 
+
+Duration : 3 Months 
+
+Description:  lane  detection  is  a  computer  vision  task  that 
+involves identifying the boundaries of driving  
+lanes in a video or image of a road scene. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+ 
+",SUBASH S,subash79sugan@gmail.com,"('', '979', '158', '7937')",True
+4,../data/input/example_resumes\Subash update.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE  
+    I  am  looking  for  a  position  to  kickstart  my  career 
+where  can  utilize  my  interpersonal  skills  to  achieve 
+goals of a company and to gain practical experience. 
+
+KEY SKILLS  
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS  
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE (INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab (Robotics and Artificial            
+
+Intelligence Company) – Nanganallur 
+
+Duration : February 2024 – March 2024 
+
+PROJECT  
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves  
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+               Chengalpattu , 
+               Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+ (2019-2022) 
+ Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+ Meenakshi Ammal 
+Matriculation Higher 
+Secondary School -  
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+
+Serva Sev  Vidyalaya   
+Matriculation School  
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"('91', '979', '158', '7937')",True
+5,../data/input/example_resumes\Subash update2.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE 
+
+I am looking for a data analyst position to kickstart 
+my career where can utilize my interpersonal skills to 
+achieve  goals  of  a  company  and  to  gain  practical 
+experience. 
+
+KEY  SKILLS 
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  Data Analysis 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS 
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE(INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab 
+Description: Collaborate with  team, contribute and thrive in a 
+dynamic, data-driven environment. There  expertise in SQL, Python, 
+and data visualization tools to make a the result as much wanted. 
+
+PROJECT 
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves 
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+
+Chengalpattu , 
+Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+(2019-2022) 
+Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+Meenakshi Ammal 
+Matriculation Higher 
+Secondary School - 
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+Serva Sev Vidyalaya 
+Matriculation School 
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"('91', '979', '158', '7937')",True
+6,../data/input/example_resumes\Subash update3.pdf,.pdf,"SUBASH S 
+
+FRESHER 
+
+PROFILE 
+
+I am looking for a data analyst position to kickstart 
+my career where can utilize my interpersonal skills to 
+achieve  goals  of  a  company  and  to  gain  practical 
+experience. 
+
+KEY  SKILLS 
+
+➢  MS Excel 
+➢  Python 
+➢  Machine Learning 
+➢  Data Analysis 
+➢  SQL 
+➢  Power Bi 
+
+CERTIFICATIONS 
+
+➢  DATA SCIENCE INTERNSHIP in machine learning 
+
+➢  PYTHON programming course 
+
+➢  AI WITH DATA SCIENCE INTERNSHIP - (Feb-Mar)2024 
+
+EXPERIENCE(INTERNSHIP) 
+
+Role :  Junior Research Fellow(JRF) 
+Company Name : Evolve Robot Lab 
+Description: Collaborate with  team, contribute and thrive in a 
+dynamic, data-driven environment. There  expertise in SQL, Python, 
+and data visualization tools to make a the result as much wanted. 
+
+PROJECT 
+
+➢  “ROAD LANE DETECTION WITH OPENCV"" 
+
+Description:  lane  detection  is  a  computer  vision task  that 
+involves  identifying  the  boundaries  of  driving  lanes  in  a 
+video or image of a road scene. 
+
+➢  “IMAGE CLASSIFICATION USING CNN” 
+
+Description:  Image  classification  using  convolutional 
+neural network is a Deep learning techniques that involves 
+training  a  neural  network  to  recognize  and  categorize 
+images  into predefined classes or categories. 
+
+CONTACT 
+
+Mobile : +91 9791587937 
+Mail Id : Subash79sugan@gmail.com 
+Address: Theettalam, 
+
+Chengalpattu , 
+Tamil Nadu – 603406 
+
+EDUCATION 
+
+➢  PURSUING MSC IN DATA 
+SCIENCE & BUSINESS 
+ANALYST (2022-2024) 
+Vels Institute of Science, 
+Technology & Advanced 
+Studies (VISTAS) - Pallavaram 
+with 75%. 
+
+➢  BACHELOR OF SCIENCE 
+
+IN MATHEMATICS 
+(2019-2022) 
+Meenakshi Ammal Arts & 
+Science College - Uthiramerur 
+with 75.5%. 
+
+➢  HSC - (2017-2019) 
+Meenakshi Ammal 
+Matriculation Higher 
+Secondary School - 
+Uthiramerur with 69%. 
+
+➢  SSLC - (2016-2017) 
+Serva Sev Vidyalaya 
+Matriculation School 
+Uthiramerur with 96.2% 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",SUBASH S,Subash79sugan@gmail.com,"('91', '979', '158', '7937')",True
